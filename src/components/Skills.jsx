@@ -3,44 +3,41 @@ import "./Skills.css";
 
 const groups = {
   Languages: [
-    { name: "C++", context: "Problem solving · DSA" },
-    { name: "Python", context: "Machine learning · Automation" },
-    { name: "SQL", context: "Queries · Data handling" },
-    { name: "Java", context: "Android development" },
-    { name: "Kotlin", context: "Android fundamentals" },
+    { name: "C++", context: "Strong · DSA and problem solving" },
+    { name: "Python", context: "Working knowledge · Machine learning" },
+    { name: "SQL", context: "Strong · Queries and data handling" },
+    { name: "Java", context: "Fundamentals · Android coursework" },
     { name: "C", context: "Programming foundations" },
   ],
   "AI / ML": [
-    { name: "Machine Learning", context: "Predictive modelling" },
+    { name: "Machine Learning", context: "Model development and evaluation" },
     { name: "Computer Vision", context: "Object detection · OpenCV" },
-    { name: "YOLOv8", context: "Industrial safety detection" },
-    { name: "Scikit-learn", context: "Model development" },
-    { name: "GANs", context: "Research exploration · 5G IDS" },
-    { name: "Google Colab", context: "Model training · GPU workflows" },
+    { name: "YOLOv8", context: "Industrial-safety detection project" },
+    { name: "Scikit-learn", context: "Classical machine-learning workflows" },
+    { name: "GANs", context: "Research exploration for 5G IDS" },
+    { name: "Google Colab", context: "Model training and GPU workflows" },
   ],
-  Development: [
-    { name: "React", context: "Portfolio · Project dashboards" },
-    { name: "JavaScript", context: "Frontend development" },
-    { name: "HTML / CSS", context: "Responsive interfaces" },
-    { name: "Flask", context: "Python backend" },
-    { name: "Streamlit", context: "ML application interfaces" },
-    { name: "Android Studio", context: "Android applications" },
+  "Core Areas": [
+    { name: "Data Structures & Algorithms", context: "1,200+ problems solved" },
+    { name: "Competitive Programming", context: "40+ coding contests" },
+    { name: "Cybersecurity Research", context: "5G network intrusion detection" },
+    { name: "IoT Integration", context: "ESP32 sensor-based project work" },
   ],
-  Tools: [
-    { name: "Git & GitHub", context: "Version control · Collaboration" },
-    { name: "Vite", context: "Frontend tooling" },
-    { name: "Tailwind CSS", context: "UI styling" },
-    { name: "ESP32", context: "IoT sensor integration" },
-    { name: "SQLite", context: "Project data storage" },
-    { name: "Cisco Packet Tracer", context: "Network labs" },
+  "Tools & Platforms": [
+    { name: "Git & GitHub", context: "Version control and collaboration" },
+    { name: "Android Studio", context: "Android application development" },
+    { name: "Google Colab", context: "Notebook-based ML experiments" },
+    { name: "Cisco Packet Tracer", context: "Computer networks lab practice" },
+    { name: "ESP32", context: "Microcontroller and sensor integration" },
+    { name: "Streamlit", context: "Machine-learning app interface" },
   ],
 };
 
 const categoryNotes = {
-  Languages: "The programming foundations I use for problem solving and application development.",
-  "AI / ML": "Tools and methods explored through machine-learning projects and research.",
-  Development: "Technologies used to turn ideas and models into usable applications.",
-  Tools: "The development, version-control, hardware and learning tools in my workflow.",
+  Languages: "Programming languages I've studied and used, with an honest indication of my current level.",
+  "AI / ML": "Methods and tools applied in machine-learning projects and research exploration.",
+  "Core Areas": "Problem-solving strengths and technical domains I've explored through hands-on work.",
+  "Tools & Platforms": "Platforms and tools I've used in projects, coursework and experiments.",
 };
 
 export default function Skills() {
@@ -50,8 +47,8 @@ export default function Skills() {
       <div className="skills-wrap">
         <header className="skills-heading">
           <span>MY TECH STACK</span>
-          <h2>Tools I use to <em>turn ideas into reality.</em></h2>
-          <p>Explore the technologies I've worked with across coursework, research and hands-on projects.</p>
+          <h2>What I know, <em>and what I've built with it.</em></h2>
+          <p>A realistic snapshot of my technical foundations, project experience and areas of exploration.</p>
         </header>
         <div className="skills-explorer">
           <nav className="skills-tabs" aria-label="Skill categories">
@@ -75,7 +72,7 @@ export default function Skills() {
             </div>
           </div>
         </div>
-        <p className="skills-footnote">A practical snapshot of my toolkit — not a ranking or a claim of equal proficiency across every technology.</p>
+        <p className="skills-footnote">I only list technologies and areas I've genuinely studied, practised or used. Project exposure does not imply equal proficiency.</p>
       </div>
     </section>
   );
