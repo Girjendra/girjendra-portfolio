@@ -3,7 +3,7 @@ import "./About.css";
 const highlights = [
   { value: "1,200+", label: "DSA problems solved" },
   { value: "40+", label: "Coding contests" },
-  { value: "IIITDM", label: "Research internship" },
+  { value: "5G IDS", label: "Research focus" },
 ];
 
 export default function About() {
@@ -37,9 +37,9 @@ export default function About() {
             <p>
               I completed a research internship at IIITDM Jabalpur, exploring
               cybersecurity research and machine-learning approaches to 5G
-              network intrusion detection, including GAN-based methods. I also
-              enjoy building end-to-end projects that connect AI models,
-              software, and real-world hardware.
+              network intrusion detection, including GAN-based adversarial methods and recovery. I also built an
+              academic AI and IoT industrial-safety prototype that combines
+              computer vision, sensor integration, and a web dashboard.
             </p>
             <p className="about-note">
               I'm focused on learning deeply, building consistently, and
