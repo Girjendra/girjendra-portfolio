@@ -1,26 +1,8 @@
-function Navbar() {
-  return (
-    <nav className="fixed top-0 w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-700">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-        
-        <a href="#home" className="text-cyan-400 font-bold text-3xl">
-          <h1 className="text-xl font-bold text-cyan-400">
-            GL
-          </h1>
-        </a>
+import { useState } from "react";
+import "./Navbar.css";
 
-        <ul className="hidden md:flex gap-6 text-sm font-medium">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#journey">Journey</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-
-      </div>
-    </nav>
-  );
+const links=[["Home","home"],["About","about"],["Skills","skills"],["Experience","experience"],["Projects","projects"],["Journey","journey"],["Terminal","terminal"],["Contact","contact"]];
+export default function Navbar(){
+ const [open,setOpen]=useState(false);
+ return <nav className="site-nav"><div className="nav-inner"><a href="#home" className="nav-brand" onClick={()=>setOpen(false)}>GL<span>.</span></a><button className="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded={open} onClick={()=>setOpen(v=>!v)}><span/><span/><span/></button><div className={open?"nav-links open":"nav-links"}>{links.map(([label,id])=><a key={id} href={`#${id}`} onClick={()=>setOpen(false)}>{label}</a>)}</div></div></nav>
 }
-
-export default Navbar;
