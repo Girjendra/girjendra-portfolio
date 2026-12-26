@@ -35,6 +35,10 @@ export default function Hero() {
           </Suspense>
           <div className="hero-orbit orbit-one" aria-hidden="true" />
           <div className="hero-orbit orbit-two" aria-hidden="true" />
+          <div className="hero-profile">
+            <img src="/images/profile.png" alt="Girjendra Lodha" />
+            <span>GIRJENDRA LODHA</span>
+          </div>
         </div>
       </div>
       <a className="hero-scroll" href="#about"><span/> SCROLL TO EXPLORE</a>
