@@ -9,6 +9,8 @@ import Footer from "./components/Footer";
 import Skills from "./components/Skills";
 import Achievements from "./components/Achievements";
 import Certificates from "./components/Certificates";
+import Activity from "./components/Activity";
+import Terminal from "./components/Terminal";
 
 function App() {
   return (
@@ -20,12 +22,13 @@ function App() {
       <Experience />
       <Projects />
       <Achievements />
+      <Activity />
       <Certificates />
       <Journey />
+      <Terminal />
       <Contact />
       <Footer />
     </>
   );
 }
-
 export default App;
