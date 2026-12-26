@@ -2,6 +2,20 @@ import "./Certificates.css";
 
 const featured = [
   {
+    title: "Python 3.x for Computer Vision",
+    issuer: "Infosys",
+    description: "A focused certification in using Python for computer-vision concepts and workflows.",
+    mark: "CV",
+    file: "/certificates/python-computer-vision.pdf",
+  },
+  {
+    title: "Hands-on Deep Learning Training",
+    issuer: "Infosys",
+    description: "Training focused on deep-learning concepts and practical learning.",
+    mark: "DL",
+    file: "/certificates/deep-learning-training.pdf",
+  },
+  {
     title: "GeekStreak60 POTD Challenge",
     issuer: "GeeksforGeeks",
     description: "Completed the 60-day Problem of the Day challenge, demonstrating consistency in daily problem solving.",
@@ -28,9 +42,7 @@ const additional = [
   { title: "AI Tools and ChatGPT Workshop", issuer: "be10x · December 20, 2026", file: "/certificates/be10x-ai-tools-chatgpt-workshop.pdf", tag: "AI workshop" },
   { title: "Basics of Python", issuer: "Infosys", file: "/certificates/basics-of-python.pdf", tag: "Python" },
   { title: "Python Foundation Certification", issuer: "Infosys", file: "/certificates/python-foundation.pdf", tag: "Python" },
-  { title: "Python 3.x for Computer Vision", issuer: "Infosys", file: "/certificates/python-computer-vision.pdf", tag: "Computer vision" },
   { title: "Hands-On Computer Vision with PyTorch 1.x", issuer: "Infosys", file: "/certificates/pytorch-computer-vision.pdf", tag: "PyTorch" },
-  { title: "Hands-on Deep Learning Training", issuer: "Infosys", file: "/certificates/deep-learning-training.pdf", tag: "Deep learning" },
 ];
 
 function PdfLink({ file, children = "Open PDF" }) {
