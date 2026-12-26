@@ -1,43 +1,70 @@
-function About() {
+import "./About.css";
+
+const highlights = [
+  { value: "AI / ML", label: "Primary interest" },
+  { value: "IIITDM", label: "Research experience" },
+  { value: "760+", label: "DSA problems solved" },
+];
+
+export default function About() {
   return (
-    <section
-      id="about"
-      className="min-h-screen flex items-center justify-center px-6"
-    >
-      <div className="max-w-5xl mx-auto">
-
-        <h2 className="text-5xl font-bold text-center mb-12">
-          About Me
-        </h2>
-
-        <div className="bg-slate-800/40 border border-slate-700 rounded-2xl p-10">
-
-          <p className="text-lg text-slate-300 leading-9">
-            I am a B.Tech Computer Science (AI/ML) student at
-            Jaypee University of Engineering and Technology, Guna,
-            with a strong interest in Artificial Intelligence,
-            Machine Learning, and Problem Solving.
-
-            My journey started with Data Structures and Algorithms,
-            where I have solved 760+ problems and consistently
-            participated in coding contests. Alongside competitive
-            programming, I enjoy building practical applications
-            ranging from Machine Learning projects to Android apps.
-
-            Currently, I am working as a Research Intern at
-            IIITDM Jabalpur, exploring domains such as Computer
-            Networks, Cyber Security, and Machine Learning.
-
-            My long-term goal is to become an AI/ML Engineer and
-            contribute to building intelligent systems that solve
-            real-world problems.
-          </p>
-
+    <section id="about" className="about-section">
+      <div className="about-wrap">
+        <div className="about-heading">
+          <span className="section-kicker">A LITTLE ABOUT ME</span>
+          <h2>Curiosity drives me.<br /><span>Code lets me build.</span></h2>
         </div>
 
+        <div className="about-layout">
+          <div className="about-photo-frame">
+            <div className="about-photo-glow" />
+            <img
+              src="/images/girjendra-about.webp"
+              alt="Girjendra Lodha"
+              className="about-photo"
+              loading="lazy"
+            />
+            <div className="about-photo-caption">
+              <span className="about-live-dot" />
+              <span>ALWAYS LEARNING, ALWAYS BUILDING</span>
+            </div>
+            <div className="about-photo-index">01 / THE PERSON BEHIND THE CODE</div>
+          </div>
+
+          <div className="about-copy">
+            <p className="about-lead">
+              I'm a Computer Science student specializing in AI/ML at
+              Jaypee University of Engineering and Technology, Guna.
+            </p>
+            <p>
+              I enjoy turning ideas into working software — from intelligent
+              applications and computer-vision systems to tools that solve
+              practical problems. I care about understanding how things work,
+              learning continuously, and improving through consistent practice.
+            </p>
+            <p>
+              My research internship at IIITDM Jabalpur gave me the opportunity
+              to explore cybersecurity research and machine-learning approaches
+              to network intrusion detection. Alongside research, I keep
+              strengthening my foundations through data structures, algorithms,
+              and hands-on projects.
+            </p>
+            <p className="about-note">
+              My direction is simple: keep learning deeply, build responsibly,
+              and create technology that is genuinely useful.
+            </p>
+
+            <div className="about-highlights">
+              {highlights.map((item) => (
+                <div className="about-highlight" key={item.label}>
+                  <strong>{item.value}</strong>
+                  <span>{item.label}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
 }
-
-export default About;
