@@ -1,45 +1,56 @@
-function Certificates() {
+import "./Certificates.css";
+
+const certificates = [
+  {
+    title: "GeekStreak60 POTD Challenge",
+    issuer: "GeeksforGeeks",
+    description: "Recognition for completing the 60-day Problem of the Day challenge.",
+    href: "https://media.geeksforgeeks.org/auth-certificates/1779215400/433f1e19ad865be0a64a86f85e8b8b10.png",
+    action: "View certificate",
+    available: true,
+    mark: "GFG",
+  },
+  {
+    title: "Dynamic Programming Camp",
+    issuer: "Dynamic Programming Camp",
+    description: "Certificate image is being moved to the portfolio so it can be displayed reliably.",
+    href: null,
+    action: null,
+    available: false,
+    mark: "DP",
+  },
+];
+
+export default function Certificates() {
   return (
-    <section id="certificates" className="py-20 px-6">
-      <h2 className="text-5xl font-bold text-center mb-12">
-        Certificates
-      </h2>
-
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
-
-        <div className="bg-slate-800 p-6 rounded-2xl">
-          <h3 className="text-2xl font-bold text-cyan-400 mb-4">
-            GeekStreak60 POTD Challenge
-          </h3>
-
-          <a
-            href="https://media.geeksforgeeks.org/auth-certificates/1779215400/433f1e19ad865be0a64a86f85e8b8b10.png"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-cyan-500 text-black px-5 py-2 rounded-lg"
-          >
-            View Certificate
-          </a>
+    <section id="certificates" className="certificates-section">
+      <div className="certificates-wrap">
+        <header className="certificates-heading">
+          <span>LEARNING MILESTONES</span>
+          <h2>Proof of <em>progress.</em></h2>
+          <p>Certificates earned through focused learning and consistent effort.</p>
+        </header>
+        <div className="certificates-grid">
+          {certificates.map((certificate) => (
+            <article className="certificate-card" key={certificate.title}>
+              <div className="certificate-art">
+                <span>{certificate.mark}</span>
+                <small>{certificate.available ? "CERTIFICATE" : "CERTIFICATE FILE NEEDED"}</small>
+              </div>
+              <div className="certificate-copy">
+                <span>{certificate.issuer}</span>
+                <h3>{certificate.title}</h3>
+                <p>{certificate.description}</p>
+                {certificate.available ? (
+                  <a href={certificate.href} target="_blank" rel="noreferrer">{certificate.action} ↗</a>
+                ) : (
+                  <span className="certificate-pending">Preview pending upload</span>
+                )}
+              </div>
+            </article>
+          ))}
         </div>
-
-        <div className="bg-slate-800 p-6 rounded-2xl">
-          <h3 className="text-2xl font-bold text-cyan-400 mb-4">
-            Dynamic Programming Camp
-          </h3>
-
-          <a
-            href="https://d3uam8jk4sa4y4.cloudfront.net/static/certificates/Dynamic_Programming_camp/girjendra-lodha.png"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-cyan-500 text-black px-5 py-2 rounded-lg"
-          >
-            View Certificate
-          </a>
-        </div>
-
       </div>
     </section>
   );
 }
-
-export default Certificates;
