@@ -1,68 +1,82 @@
-function Skills() {
-  const coreSkills = [
-    "C++",
-    "Java",
-    "Python",
-    "DSA",
-    "Competitive Programming",
-    "Machine Learning",
-    "Android Development",
-    "Git & GitHub",
-  ];
+import { useState } from "react";
+import "./Skills.css";
 
-  const learningSkills = [
-    "Deep Learning",
-    "Computer Networks",
-    "Cybersecurity",
-  ];
+const groups = {
+  Languages: [
+    { name: "C++", context: "Problem solving · DSA" },
+    { name: "Python", context: "Machine learning · Automation" },
+    { name: "SQL", context: "Queries · Data handling" },
+    { name: "Java", context: "Android development" },
+    { name: "Kotlin", context: "Android fundamentals" },
+    { name: "C", context: "Programming foundations" },
+  ],
+  "AI / ML": [
+    { name: "Machine Learning", context: "Predictive modelling" },
+    { name: "Computer Vision", context: "Object detection · OpenCV" },
+    { name: "YOLOv8", context: "Industrial safety detection" },
+    { name: "Scikit-learn", context: "Model development" },
+    { name: "GANs", context: "Research exploration · 5G IDS" },
+    { name: "Google Colab", context: "Model training · GPU workflows" },
+  ],
+  Development: [
+    { name: "React", context: "Portfolio · Project dashboards" },
+    { name: "JavaScript", context: "Frontend development" },
+    { name: "HTML / CSS", context: "Responsive interfaces" },
+    { name: "Flask", context: "Python backend" },
+    { name: "Streamlit", context: "ML application interfaces" },
+    { name: "Android Studio", context: "Android applications" },
+  ],
+  Tools: [
+    { name: "Git & GitHub", context: "Version control · Collaboration" },
+    { name: "Vite", context: "Frontend tooling" },
+    { name: "Tailwind CSS", context: "UI styling" },
+    { name: "ESP32", context: "IoT sensor integration" },
+    { name: "SQLite", context: "Project data storage" },
+    { name: "Cisco Packet Tracer", context: "Network labs" },
+  ],
+};
 
+const categoryNotes = {
+  Languages: "The programming foundations I use for problem solving and application development.",
+  "AI / ML": "Tools and methods explored through machine-learning projects and research.",
+  Development: "Technologies used to turn ideas and models into usable applications.",
+  Tools: "The development, version-control, hardware and learning tools in my workflow.",
+};
+
+export default function Skills() {
+  const [active, setActive] = useState("Languages");
   return (
-    <section id="skills" className="py-20 px-6">
-      <h2 className="text-5xl font-bold text-center mb-12">
-        Skills
-      </h2>
-
-      {/* Core Skills */}
-      <div className="max-w-5xl mx-auto mb-12">
-        <h3 className="text-2xl font-semibold text-cyan-400 text-center mb-6">
-          Core Skills
-        </h3>
-
-        <div className="flex flex-wrap justify-center gap-4">
-          {coreSkills.map((skill, index) => (
-            <div
-              key={index}
-              className="bg-slate-800 px-6 py-3 rounded-full border border-cyan-500
-              hover:bg-cyan-500 hover:text-black hover:scale-105
-              transition-all duration-300"
-            >
-              {skill}
+    <section id="skills" className="skills-section">
+      <div className="skills-wrap">
+        <header className="skills-heading">
+          <span>MY TECH STACK</span>
+          <h2>Tools I use to <em>turn ideas into reality.</em></h2>
+          <p>Explore the technologies I've worked with across coursework, research and hands-on projects.</p>
+        </header>
+        <div className="skills-explorer">
+          <nav className="skills-tabs" aria-label="Skill categories">
+            {Object.keys(groups).map((category) => (
+              <button key={category} type="button" className={active === category ? "active" : ""} onClick={() => setActive(category)} aria-pressed={active === category}>
+                {category}<span>{String(groups[category].length).padStart(2, "0")}</span>
+              </button>
+            ))}
+          </nav>
+          <div className="skills-content" aria-live="polite">
+            <div className="skills-content-heading"><div><small>EXPLORING CATEGORY</small><h3>{active}</h3></div><p>{categoryNotes[active]}</p></div>
+            <div className="skills-grid">
+              {groups[active].map((skill, index) => (
+                <article className="skill-tile" key={skill.name}>
+                  <span className="skill-number">0{index + 1}</span>
+                  <span className="skill-mark">{skill.name.slice(0, 2).toUpperCase()}</span>
+                  <div><h4>{skill.name}</h4><p>{skill.context}</p></div>
+                  <span className="skill-arrow" aria-hidden="true">↗</span>
+                </article>
+              ))}
             </div>
-          ))}
+          </div>
         </div>
-      </div>
-
-      {/* Currently Learning */}
-      <div className="max-w-5xl mx-auto">
-        <h3 className="text-2xl font-semibold text-cyan-400 text-center mb-6">
-          Currently Learning
-        </h3>
-
-        <div className="flex flex-wrap justify-center gap-4">
-          {learningSkills.map((skill, index) => (
-            <div
-              key={index}
-              className="bg-slate-800 px-6 py-3 rounded-full border border-yellow-500
-              hover:bg-yellow-500 hover:text-black hover:scale-105
-              transition-all duration-300"
-            >
-              {skill}
-            </div>
-          ))}
-        </div>
+        <p className="skills-footnote">A practical snapshot of my toolkit — not a ranking or a claim of equal proficiency across every technology.</p>
       </div>
     </section>
   );
 }
-
-export default Skills;
