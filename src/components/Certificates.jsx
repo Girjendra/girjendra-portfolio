@@ -1,25 +1,41 @@
 import "./Certificates.css";
 
-const certificates = [
+const featured = [
   {
     title: "GeekStreak60 POTD Challenge",
     issuer: "GeeksforGeeks",
-    description: "Recognition for completing the 60-day Problem of the Day challenge.",
-    href: "https://media.geeksforgeeks.org/auth-certificates/1779215400/433f1e19ad865be0a64a86f85e8b8b10.png",
-    action: "View certificate",
-    available: true,
+    description: "Completed the 60-day Problem of the Day challenge, demonstrating consistency in daily problem solving.",
     mark: "GFG",
+    file: "/certificates/geekstreak60.pdf",
   },
   {
     title: "Dynamic Programming Camp",
-    issuer: "Dynamic Programming Camp",
-    description: "Certificate image is being moved to the portfolio so it can be displayed reliably.",
-    href: null,
-    action: null,
-    available: false,
+    issuer: "AlgoUniversity",
+    description: "Completed the camp under the mentorship of Manas Kumar Verma, covering Matrix Exponentiation and SQRT Decomposition.",
     mark: "DP",
+    file: "/certificates/dynamic-programming-camp.pdf",
+  },
+  {
+    title: "AI Tools & Claude Workshop",
+    issuer: "be10x · June 7, 2026",
+    description: "Workshop covering AI-assisted presentations, data analysis, coding and debugging.",
+    mark: "AI",
+    file: "/certificates/be10x-ai-tools-claude-workshop.pdf",
   },
 ];
+
+const additional = [
+  { title: "AI Tools and ChatGPT Workshop", issuer: "be10x · December 20, 2026", file: "/certificates/be10x-ai-tools-chatgpt-workshop.pdf", tag: "AI workshop" },
+  { title: "Basics of Python", issuer: "Infosys", file: "/certificates/basics-of-python.pdf", tag: "Python" },
+  { title: "Python Foundation Certification", issuer: "Infosys", file: "/certificates/python-foundation.pdf", tag: "Python" },
+  { title: "Python 3.x for Computer Vision", issuer: "Infosys", file: "/certificates/python-computer-vision.pdf", tag: "Computer vision" },
+  { title: "Hands-On Computer Vision with PyTorch 1.x", issuer: "Infosys", file: "/certificates/pytorch-computer-vision.pdf", tag: "PyTorch" },
+  { title: "Hands-on Deep Learning Training", issuer: "Infosys", file: "/certificates/deep-learning-training.pdf", tag: "Deep learning" },
+];
+
+function PdfLink({ file, children = "Open PDF" }) {
+  return <a className="certificate-pdf-link" href={file} target="_blank" rel="noreferrer">{children} <span aria-hidden="true">↗</span></a>;
+}
 
 export default function Certificates() {
   return (
@@ -28,27 +44,40 @@ export default function Certificates() {
         <header className="certificates-heading">
           <span>LEARNING MILESTONES</span>
           <h2>Proof of <em>progress.</em></h2>
-          <p>Certificates earned through focused learning and consistent effort.</p>
+          <p>Selected achievements, workshops and certifications from continuous learning.</p>
         </header>
+
         <div className="certificates-grid">
-          {certificates.map((certificate) => (
+          {featured.map((certificate) => (
             <article className="certificate-card" key={certificate.title}>
-              <div className="certificate-art">
+              <div className="certificate-art" aria-hidden="true">
                 <span>{certificate.mark}</span>
-                <small>{certificate.available ? "CERTIFICATE" : "CERTIFICATE FILE NEEDED"}</small>
+                <small>VERIFIED LEARNING</small>
               </div>
               <div className="certificate-copy">
                 <span>{certificate.issuer}</span>
                 <h3>{certificate.title}</h3>
                 <p>{certificate.description}</p>
-                {certificate.available ? (
-                  <a href={certificate.href} target="_blank" rel="noreferrer">{certificate.action} ↗</a>
-                ) : (
-                  <span className="certificate-pending">Preview pending upload</span>
-                )}
+                <PdfLink file={certificate.file}>View certificate PDF</PdfLink>
               </div>
             </article>
           ))}
+        </div>
+
+        <div className="additional-certificates">
+          <div className="additional-certificates-heading">
+            <div><span>MORE TO EXPLORE</span><h3>Additional learning</h3></div>
+            <p>Workshops and course certifications</p>
+          </div>
+          <ul>
+            {additional.map((certificate) => (
+              <li key={certificate.title}>
+                <div><strong>{certificate.title}</strong><span>{certificate.issuer}</span></div>
+                <span className="certificate-tag">{certificate.tag}</span>
+                <PdfLink file={certificate.file}>PDF</PdfLink>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
