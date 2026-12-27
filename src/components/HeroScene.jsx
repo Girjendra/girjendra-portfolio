@@ -30,7 +30,7 @@ function Monitor() {
           <meshBasicMaterial color={color} />
         </mesh>
       ))}
-      <Text sdfGlyphSize={256} position={[-0.57, 1.42, 0.086]} fontSize={0.054} sdfGlyphSize={512} color="#91a9c4" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[-0.57, 1.42, 0.086]} fontSize={0.044} color="#91a9c4" anchorX="left" anchorY="middle">
         girjendra.dev / workspace
       </Text>
       <mesh position={[0, 1.33, 0.085]}>
@@ -160,7 +160,7 @@ export default function HeroScene() {
   return (
     <div ref={host} className="hero-scene" aria-label="Interactive 3D futuristic developer workspace">
       {isVisible && (
-        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={isMobile ? 1.8 : [1, 1.5]} gl={{ antialias: true, powerPreference: "high-performance" }}>
+        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={isMobile ? 1.5 : [1, 1.5]} gl={{ antialias: true, powerPreference: "high-performance" }}>
           <Suspense fallback={null}>
             <ambientLight intensity={1.15} />
             <directionalLight position={[3, 5, 4]} intensity={1.8} color="#b9eaff" />
