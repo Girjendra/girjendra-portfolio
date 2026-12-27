@@ -40,7 +40,7 @@ function Monitor() {
       <Text sdfGlyphSize={256} position={[-0.86, 1.20, 0.086]} fontSize={0.064} color="#00e5ff" anchorX="left" anchorY="middle">
         Hey, welcome!
       </Text>
-      <Html transform position={[-0.35, 1.20, 0.088]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
+      <Html transform center position={[-0.28, 1.27, 0.09]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
         <span style={{ fontFamily: "Segoe UI Emoji, sans-serif", fontSize: "16px", lineHeight: 1 }}>👋</span>
       </Html>
       <Text sdfGlyphSize={256} position={[-0.86, 1.00, 0.086]} fontSize={0.071} color="#e8faff" anchorX="left" anchorY="middle">
