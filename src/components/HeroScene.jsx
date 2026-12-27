@@ -37,7 +37,7 @@ function Monitor() {
         <planeGeometry args={[1.88, 0.006]} />
         <meshBasicMaterial color="#21445f" />
       </mesh>
-      <Html transform position={[-0.56, 1.20, 0.09]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
+      <Html transform position={[-0.48, 1.20, 0.09]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
         <div className="workspace-welcome">
           <span>Hey, welcome!</span>
           <span className="workspace-welcome-emoji">👋</span>
