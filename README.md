@@ -1,46 +1,97 @@
-# Girjendra Portfolio
+# Girjendra Lodha — Developer Portfolio
 
-Personal portfolio website showcasing my projects, achievements, research internship experience, and coding journey.
+<p align="center">
+  <strong>AI/ML Developer · Software Development · Problem Solving</strong>
+</p>
 
-## 🚀 Tech Stack
+<p align="center">
+  A personal portfolio showcasing my work in machine learning, computer vision, software projects, research, and competitive programming.
+</p>
 
-- React
-- Vite
-- Tailwind CSS
-- JavaScript
-- HTML/CSS
+<p align="center">
+  <a href="https://girjendra-portfolio.vercel.app/">Live Portfolio</a> ·
+  <a href="https://girjendra-portfolio-5f8hmmnn0-girjendra-s-projects.vercel.app/">Latest Design Preview</a> ·
+  <a href="https://github.com/Girjendra">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/girjendra/">LinkedIn</a>
+</p>
 
-## ✨ Features
+---
 
-- Responsive Portfolio Website
-- Research Internship Showcase
-- Project Gallery
-- Coding Journey Timeline
-- Achievements & Certificates
-- Resume Download
-- Contact Section
+## Overview
 
-## 📂 Projects
+This portfolio brings together my technical journey, selected projects, research experience, achievements, and ways to connect. It features a dark visual identity, an interactive 3D developer workspace, responsive layouts, and dedicated sections for exploring my work.
 
-### MathMaster Kids
-Android educational application designed to improve arithmetic skills.
+## Highlights
 
-### Grid O-X App
-Android Tic-Tac-Toe game featuring winner detection and game state management.
+- Interactive 3D workspace built with Three.js, React Three Fiber, and Drei.
+- Responsive design for desktop and mobile screens.
+- About, skills, experience, projects, achievements, certificates, and journey sections.
+- Featured SafeSight industrial-safety academic prototype with real dashboard and detection screenshots.
+- Interactive developer terminal with portfolio navigation commands.
+- Coding-practice and GitHub highlights.
+- Resume download and contact links.
 
-### Diabetes Predictor App
-Machine Learning application that predicts diabetes risk based on health parameters.
+## Featured Project
 
-### Web Chess App
-Web-based chess application built using Flask and Python.
+### AI & IoT Based Hazardous Activity Detection System for Industrial Safety
 
-## 📫 Contact
+An academic prototype exploring computer-vision-based safety monitoring with sensor integration.
 
-- Email: shivaji12889@gmail.com
-- LinkedIn: linkedin.com/in/girjendra
-- GitHub: github.com/Girjendra
+- Custom six-class YOLOv8s object-detection model.
+- OpenCV-based video analysis.
+- ESP32 sensor integration.
+- Flask backend and React dashboard.
+- Automated alert workflow and monitoring interface.
 
-## 👨‍💻 Author
+> This is an academic project prototype, not a certified or production-ready industrial safety system.
 
-Girjendra Lodha
-Research Intern @ IIITDM Jabalpur
+## Other Projects
+
+- **Diabetes Predictor** — machine-learning application for estimating diabetes risk from health parameters.
+- **Web Chess** — browser-based chess application.
+- **MathMaster Kids** — educational Android application for arithmetic practice.
+- **Grid O-X** — Android Tic-Tac-Toe game.
+
+See the portfolio for project details and available source-code or demo links.
+
+## Experience
+
+**Research Intern — IIITDM Jabalpur**
+
+Completed a six-week research internship exploring cybersecurity and machine-learning approaches for 5G network intrusion detection, including GAN-based adversarial methods and recovery.
+
+## Tech Stack
+
+- **Frontend:** React, Vite, Tailwind CSS
+- **3D & Graphics:** Three.js, React Three Fiber, Drei
+- **Languages:** JavaScript, with project work across C++, Python, Java, and SQL
+- **Tools:** Git, GitHub, Vercel
+
+## Run Locally
+
+```bash
+git clone https://github.com/Girjendra/girjendra-portfolio.git
+cd girjendra-portfolio
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (usually `http://localhost:5173`).
+
+To create and preview a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Connect
+
+- **Portfolio:** https://girjendra-portfolio.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/girjendra/
+- **GitHub:** https://github.com/Girjendra
+- **Email:** shivaji12889@gmail.com
+
+---
+
+<p align="center">Designed and built by <strong>Girjendra Lodha</strong>.</p>
