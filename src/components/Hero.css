@@ -42,4 +42,4 @@
 .workspace-footer{display:flex;align-items:center;justify-content:space-between;padding-right:95px;box-sizing:border-box;font-size:10px;line-height:1.2}
 .workspace-footer span:first-child{color:#00f0b5}
 .workspace-footer span:last-child{color:#9b7aff}
-@media(max-width:600px){.workspace-content{width:420px;gap:17px;transform:translateY(-3px)}.workspace-welcome,.workspace-main-line{font-size:16px}.workspace-welcome-emoji{font-size:16px}}
+@media(max-width:600px){.workspace-content{width:420px;gap:17px;transform:translateY(-100px)}.workspace-welcome,.workspace-main-line{font-size:16px}.workspace-welcome-emoji{font-size:16px}}
