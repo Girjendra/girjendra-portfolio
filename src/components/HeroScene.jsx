@@ -47,17 +47,17 @@ function Monitor() {
       <Text position={[-0.82, 0.60, 0.086]} fontSize={0.068} color="#bd68ff" anchorX="left" anchorY="middle">
         Curious mind. Developer mindset.
       </Text>
-      <Text position={[-0.82, 0.37, 0.086]} fontSize={0.052} color="#00d9ff" anchorX="left" anchorY="middle">
+      <Text position={[-0.82, 0.50, 0.086]} fontSize={0.052} color="#00d9ff" anchorX="left" anchorY="middle">
         Exploring AI · Building projects · Solving problems
       </Text>
-      <mesh position={[-0.02, 0.23, 0.085]}>
+      <mesh position={[-0.02, 0.38, 0.085]}>
         <planeGeometry args={[1.55, 0.006]} />
         <meshBasicMaterial color="#21445f" />
       </mesh>
-      <Text position={[-0.82, 0.10, 0.086]} fontSize={0.055} color="#00f0b5" anchorX="left" anchorY="middle">
+      <Text position={[-0.82, 0.27, 0.086]} fontSize={0.055} color="#00f0b5" anchorX="left" anchorY="middle">
         ● ALWAYS LEARNING
       </Text>
-      <Text position={[0.16, 0.10, 0.086]} fontSize={0.052} color="#9b7aff" anchorX="left" anchorY="middle">
+      <Text position={[0.16, 0.27, 0.086]} fontSize={0.052} color="#9b7aff" anchorX="left" anchorY="middle">
         AI / CODE / CREATE
       </Text>
       <mesh position={[0, -0.02, 0]}>
