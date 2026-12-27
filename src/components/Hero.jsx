@@ -31,7 +31,18 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero-visual">
-          <Suspense fallback={<div className="scene-fallback">Preparing the workspace…</div>}>
+          <Suspense fallback={
+            <div className="scene-loading-preview" aria-label="Loading interactive workspace">
+              <div className="loading-monitor">
+                <div className="loading-monitor-top"><i/><i/><i/><span>girjendra.dev / workspace</span></div>
+                <strong>Hey, welcome! 👋</strong>
+                <b>Ideas are meant to be built.</b>
+                <em>Curious mind. Developer mindset.</em>
+                <small>Exploring AI · Building projects · Solving problems</small>
+                <div className="loading-monitor-footer">● ALWAYS LEARNING <span>AI / CODE / CREATE</span></div>
+              </div>
+            </div>
+          }>
             <HeroScene />
           </Suspense>
           <div className="hero-orbit orbit-one" aria-hidden="true" />
