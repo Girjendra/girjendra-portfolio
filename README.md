@@ -168,6 +168,14 @@ Areas explored:
 
 These milestones reflect consistent practice in data structures and algorithms, competitive programming, and long-term learning habits.
 
+## AI-assisted development
+
+This portfolio was developed with the assistance of **ChatGPT** as part of an AI-assisted development workflow.
+
+AI assistance supported the development process through design exploration, implementation guidance, code generation and refinement, troubleshooting, and iterative improvements. The project direction, feature choices, review, testing, and final refinements were guided through an iterative human–AI workflow.
+
+**Transparency note:** The technologies listed below describe the tools and frameworks used in this project. Their presence in the codebase should not be taken to mean that I independently mastered every technology or wrote every part of the implementation from scratch. I am continuing to learn and understand the underlying tools as I develop the project.
+
 ## Technology
 
 The portfolio itself is built with the following stack:
