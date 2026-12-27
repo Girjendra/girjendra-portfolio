@@ -31,6 +31,15 @@
 .screen-progress span:nth-child(3n){opacity:.25}
 .screen-status{margin-top:0;padding-top:7px}
 
-/* Keep the HTML greeting proportional to the 3D text on narrow screens */
-.workspace-welcome{display:inline-flex;align-items:center;justify-content:flex-start;gap:7px;white-space:nowrap;font-family:Arial,sans-serif;font-size:16px;font-weight:600;color:#00e5ff;line-height:1.2}
+/* One responsive DOM layout keeps every line aligned inside the 3D monitor. */
+.workspace-content{width:420px;display:flex;flex-direction:column;align-items:stretch;gap:17px;box-sizing:border-box;font-family:Arial,sans-serif;white-space:nowrap;line-height:1.2}
+.workspace-welcome{display:flex;align-items:center;justify-content:flex-start;gap:7px;font-size:16px;font-weight:700;color:#00e5ff;line-height:1.2}
 .workspace-welcome-emoji{display:inline-block;flex:none;font-family:"Segoe UI Emoji","Apple Color Emoji",sans-serif;font-size:16px;line-height:1}
+.workspace-main-line{font-size:16px;font-weight:500;color:#e8faff;line-height:1.2}
+.workspace-tagline{font-size:11px;font-weight:500;color:#bd68ff;line-height:1.2}
+.workspace-description{font-size:9px;font-weight:400;color:#00d9ff;line-height:1.2}
+.workspace-content-divider{height:1px;width:100%;margin-top:1px;background:#21445f}
+.workspace-footer{display:flex;align-items:center;justify-content:space-between;font-size:10px;line-height:1.2}
+.workspace-footer span:first-child{color:#00f0b5}
+.workspace-footer span:last-child{color:#9b7aff}
+@media(max-width:600px){.workspace-content{width:420px;gap:17px}.workspace-welcome,.workspace-main-line{font-size:16px}.workspace-welcome-emoji{font-size:16px}}
