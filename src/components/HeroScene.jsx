@@ -37,11 +37,11 @@ function Monitor() {
         <planeGeometry args={[1.88, 0.006]} />
         <meshBasicMaterial color="#21445f" />
       </mesh>
-      <Text sdfGlyphSize={256} position={[-0.86, 1.20, 0.086]} fontSize={0.071} color="#00e5ff" anchorX="left" anchorY="middle">
-        Hey, welcome!
-      </Text>
-      <Html transform center position={[-0.25, 1.20, 0.09]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
-        <span className="workspace-welcome-emoji">👋</span>
+      <Html transform position={[-0.86, 1.20, 0.09]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
+        <div className="workspace-welcome">
+          <span>Hey, welcome!</span>
+          <span className="workspace-welcome-emoji">👋</span>
+        </div>
       </Html>
       <Text sdfGlyphSize={256} position={[-0.86, 1.00, 0.086]} fontSize={0.071} color="#e8faff" anchorX="left" anchorY="middle">
         Ideas are meant to be built.
