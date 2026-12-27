@@ -32,4 +32,5 @@
 .screen-status{margin-top:0;padding-top:7px}
 
 /* Keep the HTML greeting proportional to the 3D text on narrow screens */
-.workspace-welcome-emoji{display:inline-block;white-space:nowrap;font-family:"Segoe UI Emoji","Apple Color Emoji",sans-serif;font-size:16px;line-height:1}
+.workspace-welcome{display:inline-flex;align-items:center;justify-content:flex-start;gap:7px;white-space:nowrap;font-family:Arial,sans-serif;font-size:16px;font-weight:600;color:#00e5ff;line-height:1.2}
+.workspace-welcome-emoji{display:inline-block;flex:none;font-family:"Segoe UI Emoji","Apple Color Emoji",sans-serif;font-size:16px;line-height:1}
