@@ -37,31 +37,22 @@ function Monitor() {
         <planeGeometry args={[1.88, 0.006]} />
         <meshBasicMaterial color="#21445f" />
       </mesh>
-      <Html transform position={[-0.49, 1.20, 0.09]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
-        <div className="workspace-welcome">
-          <span>Hey, welcome!</span>
-          <span className="workspace-welcome-emoji">👋</span>
+      <Html transform position={[-0.86, 1.20, 0.09]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
+        <div className="workspace-content">
+          <div className="workspace-welcome">
+            <span>Hey, welcome!</span>
+            <span className="workspace-welcome-emoji">👋</span>
+          </div>
+          <div className="workspace-main-line">Ideas are meant to be built.</div>
+          <div className="workspace-tagline">Curious mind. Developer mindset.</div>
+          <div className="workspace-description">Exploring AI · Building projects · Solving problems</div>
+          <div className="workspace-content-divider" />
+          <div className="workspace-footer">
+            <span>● ALWAYS LEARNING</span>
+            <span>AI / CODE / CREATE</span>
+          </div>
         </div>
       </Html>
-      <Text sdfGlyphSize={256} position={[-0.86, 1.00, 0.086]} fontSize={0.071} color="#e8faff" anchorX="left" anchorY="middle">
-        Ideas are meant to be built.
-      </Text>
-      <Text sdfGlyphSize={256} position={[-0.86, 0.82, 0.086]} fontSize={0.049} color="#bd68ff" anchorX="left" anchorY="middle">
-        Curious mind. Developer mindset.
-      </Text>
-      <Text sdfGlyphSize={256} position={[-0.86, 0.65, 0.086]} fontSize={0.039} color="#00d9ff" anchorX="left" anchorY="middle">
-        Exploring AI · Building projects · Solving problems
-      </Text>
-      <mesh position={[0, 0.53, 0.085]}>
-        <planeGeometry args={[1.82, 0.006]} />
-        <meshBasicMaterial color="#21445f" />
-      </mesh>
-      <Text sdfGlyphSize={256} position={[-0.86, 0.43, 0.086]} fontSize={0.041} color="#00f0b5" anchorX="left" anchorY="middle">
-        ● ALWAYS LEARNING
-      </Text>
-      <Text sdfGlyphSize={256} position={[0.86, 0.43, 0.086]} fontSize={0.038} color="#9b7aff" anchorX="right" anchorY="middle">
-        AI / CODE / CREATE
-      </Text>
       <mesh position={[0, -0.02, 0]}>
         <boxGeometry args={[0.16, 0.48, 0.14]} />
         <meshStandardMaterial color="#243b5e" metalness={0.8} roughness={0.25} />
