@@ -1,6 +1,6 @@
-import { Suspense, useRef } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Float, Html, ContactShadows, Environment } from "@react-three/drei";
+import { Float, Html } from "@react-three/drei";
 import * as THREE from "three";
 
 function Monitor() {
@@ -104,19 +104,31 @@ function Workspace() {
 }
 
 export default function HeroScene() {
+  const host = useRef(null);
+  const [isVisible, setIsVisible] = useState(true);
+
+  useEffect(() => {
+    if (!host.current || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setIsVisible(entry.isIntersecting);
+    }, { rootMargin: "120px" });
+    observer.observe(host.current);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="hero-scene" aria-label="Interactive 3D futuristic developer workspace">
-      <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={[1, 1.6]} shadows>
-        <Suspense fallback={null}>
-          <ambientLight intensity={1.05} />
-          <directionalLight position={[3, 5, 4]} intensity={2.1} color="#b9eaff" castShadow />
-          <pointLight position={[-3, 1.8, 1]} intensity={26} color="#00cfff" distance={6} />
-          <pointLight position={[3, 1.5, -1]} intensity={22} color="#805cff" distance={6} />
-          <Workspace />
-          <ContactShadows position={[0, -0.55, 0]} opacity={0.45} scale={7} blur={2.6} far={3} />
-          <Environment preset="city" />
-        </Suspense>
-      </Canvas>
+    <div ref={host} className="hero-scene" aria-label="Interactive 3D futuristic developer workspace">
+      {isVisible && (
+        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={[1, 1.2]} gl={{ antialias: false, powerPreference: "low-power" }}>
+          <Suspense fallback={null}>
+            <ambientLight intensity={1.15} />
+            <directionalLight position={[3, 5, 4]} intensity={1.8} color="#b9eaff" />
+            <pointLight position={[-3, 1.8, 1]} intensity={18} color="#00cfff" distance={6} />
+            <pointLight position={[3, 1.5, -1]} intensity={16} color="#805cff" distance={6} />
+            <Workspace />
+          </Suspense>
+        </Canvas>
+      )}
       <div className="scene-caption"><span/> INTERACTIVE WORKSPACE <small>MOVE YOUR CURSOR TO EXPLORE</small></div>
     </div>
   );
