@@ -17,3 +17,16 @@
 @media(max-width:900px){.hero-shell{padding:115px 6vw 80px}.hero-inner{grid-template-columns:1fr;gap:5px}.hero-copy{text-align:center}.hero-eyebrow,.hero-actions,.hero-focus,.hero-social-proof{justify-content:center}.hero-description{margin:0 auto}.hero-visual{height:490px;min-height:390px}.hero-profile{right:5%;bottom:8%}.hero-scroll{left:6vw}}
 @media(max-width:560px){.hero-shell{padding:105px 5vw 75px}.hero-copy h1{font-size:clamp(2.484rem,10.764vw,3.56rem)}.hero-copy h2{margin-top:14.904px}.hero-description{font-size:.92rem}.hero-visual{height:298.08px;min-height:330px;margin:-10px -5vw 0}.workspace-screen{width:240px;height:155px;font-size:7px}.screen-top{height:19.044px}.screen-code{padding:10px}.scene-caption{bottom:8px;font-size:7px}.scene-caption small{display:none}.hero-actions a{flex:1 1 100%}.hero-social-proof{margin-top:24.84px;font-size:.55rem}.hero-profile{right:3%;bottom:5%;font-size:7px}.hero-profile img{width:23.184px;height:28px}}
 @media(prefers-reduced-motion:reduce){.hero-copy,.hero-scroll span:after{animation:none!important}.hero-actions a{transition:none}}
+
+/* Workspace monitor: readable, layered editor display */
+.workspace-screen{height:195px;background:linear-gradient(145deg,#081a30 0%,#071426 68%,#101b3a 100%);border-color:rgba(0,217,255,.48);box-shadow:0 0 34px rgba(0,193,255,.2),inset 0 0 26px rgba(0,217,255,.035)}
+.screen-code{padding:10px 13px}
+.screen-project-row{display:flex;align-items:center;gap:7px;padding-bottom:8px;border-bottom:1px solid rgba(116,165,205,.13);color:#7fdff0;font-size:7px;letter-spacing:.1em}
+.screen-project-row small{margin-left:auto;color:#758eaa;font-size:6px}
+.screen-live-dot{width:5px;height:5px;border-radius:50%;background:#54e2b5;box-shadow:0 0 9px #54e2b5}
+.screen-editor{padding:8px 0 5px;line-height:1.85;font-size:8px}
+.screen-editor>div{white-space:nowrap}
+.screen-progress{display:flex;gap:3px;padding:5px 0 8px}
+.screen-progress span{height:3px;flex:1;border-radius:3px;background:linear-gradient(90deg,#00d9ff,#8b6cff);opacity:.75}
+.screen-progress span:nth-child(3n){opacity:.25}
+.screen-status{margin-top:0;padding-top:7px}
