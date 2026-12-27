@@ -1,6 +1,6 @@
 import { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Float, Text } from "@react-three/drei";
+import { Float, Html, Text } from "@react-three/drei";
 import * as THREE from "three";
 
 function Monitor() {
@@ -37,29 +37,22 @@ function Monitor() {
         <planeGeometry args={[1.88, 0.006]} />
         <meshBasicMaterial color="#21445f" />
       </mesh>
-      {/* Screen typography is rendered in WebGL (SDF text), avoiding blurry DOM layers on mobile. */}
-      <Text position={[-0.82, 1.15, 0.086]} fontSize={0.105} color="#00e5ff" anchorX="left" anchorY="middle" fontWeight={700}>
-        Hey, welcome! 👋
-      </Text>
-      <Text position={[-0.82, 0.86, 0.086]} fontSize={0.098} color="#e8faff" anchorX="left" anchorY="middle">
-        Ideas are meant to be built.
-      </Text>
-      <Text position={[-0.82, 0.60, 0.086]} fontSize={0.068} color="#bd68ff" anchorX="left" anchorY="middle">
-        Curious mind. Developer mindset.
-      </Text>
-      <Text position={[-0.82, 0.50, 0.086]} fontSize={0.052} color="#00d9ff" anchorX="left" anchorY="middle">
-        Exploring AI · Building projects · Solving problems
-      </Text>
-      <mesh position={[-0.02, 0.38, 0.085]}>
-        <planeGeometry args={[1.55, 0.006]} />
-        <meshBasicMaterial color="#21445f" />
-      </mesh>
-      <Text position={[-0.82, 0.27, 0.086]} fontSize={0.055} color="#00f0b5" anchorX="left" anchorY="middle">
-        ● ALWAYS LEARNING
-      </Text>
-      <Text position={[0.16, 0.27, 0.086]} fontSize={0.052} color="#9b7aff" anchorX="left" anchorY="middle">
-        AI / CODE / CREATE
-      </Text>
+      <Html transform center position={[0.23, 0.82, -0.4]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
+        <div className="workspace-content">
+          <div className="workspace-welcome">
+            <span>Hey, welcome!</span>
+            <span className="workspace-welcome-emoji">👋</span>
+          </div>
+          <div className="workspace-main-line">Ideas are meant to be built.</div>
+          <div className="workspace-tagline">Curious mind. Developer mindset.</div>
+          <div className="workspace-description">Exploring AI · Building projects · Solving problems</div>
+          <div className="workspace-content-divider" />
+          <div className="workspace-footer">
+            <span>● ALWAYS LEARNING</span>
+            <span>AI / CODE / CREATE</span>
+          </div>
+        </div>
+      </Html>
       <mesh position={[0, -0.02, 0]}>
         <boxGeometry args={[0.16, 0.48, 0.14]} />
         <meshStandardMaterial color="#243b5e" metalness={0.8} roughness={0.25} />
@@ -84,9 +77,12 @@ function FloatingPanel({ position, rotation = [0, 0, 0], title, accent = "#00d9f
           <planeGeometry args={[0.88, 0.018]} />
           <meshBasicMaterial color={accent} />
         </mesh>
-        <Text position={[-0.42, 0.10, 0.014]} fontSize={0.075} color={accent} anchorX="left" anchorY="middle">
-          ▰ {title}
-        </Text>
+        <Html transform position={[0, 0, 0.012]} distanceFactor={2.6} style={{ pointerEvents: "none" }}>
+          <div className="float-panel">
+            <span style={{ color: accent }}>▰ {title}</span>
+            <i/><i/><i className="short"/>
+          </div>
+        </Html>
       </group>
     </Float>
   );
