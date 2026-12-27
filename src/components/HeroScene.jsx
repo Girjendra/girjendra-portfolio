@@ -36,22 +36,25 @@ function Monitor() {
         Hey, welcome!
       </Text>
       <Text sdfGlyphSize={128} position={[-0.94, 1.10, 0.084]} fontSize={0.075} color="#f1f5ff" anchorX="left" anchorY="middle">
-        There's more in you than
+        Ideas are meant to be built.
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.94, 0.084]} fontSize={0.075} color="#a78bfa" anchorX="left" anchorY="middle">
-        you've discovered.
+      <Text sdfGlyphSize={128} position={[-0.94, 0.91, 0.084]} fontSize={0.052} color="#a78bfa" anchorX="left" anchorY="middle">
+        Curious mind. Developer mindset.
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.75, 0.084]} fontSize={0.047} color="#9bb4ce" anchorX="left" anchorY="middle">
-        Keep exploring. Keep learning. Keep building.
+      <Text sdfGlyphSize={128} position={[-0.94, 0.73, 0.084]} fontSize={0.047} color="#9bb4ce" anchorX="left" anchorY="middle">
+        Exploring AI · Building projects · Solving problems
       </Text>
-      <mesh position={[0, 0.55, 0.082]}>
+      <Text sdfGlyphSize={128} position={[-0.94, 0.54, 0.084]} fontSize={0.049} color="#53dff4" anchorX="left" anchorY="middle">
+        There's more in you than you've discovered.
+      </Text>
+      <mesh position={[0, 0.43, 0.082]}>
         <planeGeometry args={[1.85, 0.008]} />
         <meshBasicMaterial color="#23425d" />
       </mesh>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.39, 0.084]} fontSize={0.05} color="#55e3bf" anchorX="left" anchorY="middle">
-        ● SYSTEM ONLINE
+      <Text sdfGlyphSize={128} position={[-0.94, 0.30, 0.084]} fontSize={0.05} color="#55e3bf" anchorX="left" anchorY="middle">
+        ● ALWAYS LEARNING
       </Text>
-      <Text sdfGlyphSize={128} position={[0.94, 0.39, 0.084]} fontSize={0.043} color="#8298b4" anchorX="right" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[0.94, 0.30, 0.084]} fontSize={0.043} color="#8298b4" anchorX="right" anchorY="middle">
         AI  /  CODE  /  CREATE
       </Text>
       {Array.from({ length: 12 }).map((_, i) => (
