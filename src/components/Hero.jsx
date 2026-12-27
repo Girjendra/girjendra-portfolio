@@ -36,7 +36,7 @@ export default function Hero() {
           <div className="hero-orbit orbit-one" aria-hidden="true" />
           <div className="hero-orbit orbit-two" aria-hidden="true" />
           <div className="hero-profile">
-            <img src="/images/profile.png" alt="Girjendra Lodha" />
+            <img src="/images/profile1.png" alt="Girjendra Lodha" />
             <span>GIRJENDRA LODHA</span>
           </div>
         </div>

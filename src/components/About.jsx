@@ -17,7 +17,7 @@ export default function About() {
         <div className="about-layout">
           <div className="about-photo-frame">
             <div className="about-photo-glow" />
-            <img src="/images/girjendra-about.webp" alt="Girjendra Lodha" className="about-photo" loading="lazy" />
+            <img src="/images/profile2.png" alt="Girjendra Lodha" className="about-photo" loading="lazy" />
             <div className="about-photo-caption"><span className="about-live-dot" /><span>ALWAYS LEARNING, ALWAYS BUILDING</span></div>
             <div className="about-photo-index">01 / THE PERSON BEHIND THE CODE</div>
           </div>
