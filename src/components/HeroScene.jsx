@@ -29,32 +29,32 @@ function Monitor() {
           <meshBasicMaterial color={color} />
         </mesh>
       ))}
-      <Text position={[-0.69, 1.56, 0.084]} fontSize={0.052} color="#91a9c4" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.69, 1.56, 0.084]} fontSize={0.052} color="#91a9c4" anchorX="left" anchorY="middle">
         girjendra.dev / workspace
       </Text>
-      <Text position={[-0.94, 1.31, 0.084]} fontSize={0.052} color="#53dff4" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 1.31, 0.084]} fontSize={0.052} color="#53dff4" anchorX="left" anchorY="middle">
         THINK. BUILD. INNOVATE.
       </Text>
-      <Text position={[-0.94, 1.13, 0.084]} fontSize={0.063} color="#a78bfa" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 1.13, 0.084]} fontSize={0.063} color="#a78bfa" anchorX="left" anchorY="middle">
         const ideas = "possibilities";
       </Text>
-      <Text position={[-0.94, 0.99, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 0.99, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
         const build = () =&gt; {"{"}
       </Text>
-      <Text position={[-0.87, 0.85, 0.084]} fontSize={0.063} color="#8ce6c2" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.87, 0.85, 0.084]} fontSize={0.063} color="#8ce6c2" anchorX="left" anchorY="middle">
         return "intelligence";
       </Text>
-      <Text position={[-0.94, 0.71, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 0.71, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
         {"}"}
       </Text>
       <mesh position={[0, 0.55, 0.082]}>
         <planeGeometry args={[1.85, 0.008]} />
         <meshBasicMaterial color="#23425d" />
       </mesh>
-      <Text position={[-0.94, 0.39, 0.084]} fontSize={0.05} color="#55e3bf" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 0.39, 0.084]} fontSize={0.05} color="#55e3bf" anchorX="left" anchorY="middle">
         ● SYSTEM ONLINE
       </Text>
-      <Text position={[0.94, 0.39, 0.084]} fontSize={0.043} color="#8298b4" anchorX="right" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[0.94, 0.39, 0.084]} fontSize={0.043} color="#8298b4" anchorX="right" anchorY="middle">
         AI  /  CODE  /  CREATE
       </Text>
       {Array.from({ length: 12 }).map((_, i) => (
@@ -157,7 +157,7 @@ export default function HeroScene() {
   return (
     <div ref={host} className="hero-scene" aria-label="Interactive 3D futuristic developer workspace">
       {isVisible && (
-        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={[1, 1.2]} gl={{ antialias: false, powerPreference: "low-power" }}>
+        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={[1, 1.5]} gl={{ antialias: true, powerPreference: "low-power" }}>
           <Suspense fallback={null}>
             <ambientLight intensity={1.15} />
             <directionalLight position={[3, 5, 4]} intensity={1.8} color="#b9eaff" />
