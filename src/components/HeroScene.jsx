@@ -30,36 +30,36 @@ function Monitor() {
           <meshBasicMaterial color={color} />
         </mesh>
       ))}
-      <Text sdfGlyphSize={128} position={[-0.57, 1.42, 0.086]} fontSize={0.044} color="#91a9c4" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[-0.57, 1.42, 0.086]} fontSize={0.044} color="#91a9c4" anchorX="left" anchorY="middle">
         girjendra.dev / workspace
       </Text>
       <mesh position={[0, 1.33, 0.085]}>
         <planeGeometry args={[1.88, 0.006]} />
         <meshBasicMaterial color="#21445f" />
       </mesh>
-      <Text sdfGlyphSize={128} position={[-0.86, 1.20, 0.086]} fontSize={0.064} color="#00e5ff" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[-0.86, 1.20, 0.086]} fontSize={0.064} color="#00e5ff" anchorX="left" anchorY="middle">
         Hey, welcome!
       </Text>
       <Html transform position={[-0.35, 1.20, 0.088]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
         <span style={{ fontFamily: "Segoe UI Emoji, sans-serif", fontSize: "16px", lineHeight: 1 }}>👋</span>
       </Html>
-      <Text sdfGlyphSize={128} position={[-0.86, 1.00, 0.086]} fontSize={0.071} color="#e8faff" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[-0.86, 1.00, 0.086]} fontSize={0.071} color="#e8faff" anchorX="left" anchorY="middle">
         Ideas are meant to be built.
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.86, 0.82, 0.086]} fontSize={0.049} color="#bd68ff" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[-0.86, 0.82, 0.086]} fontSize={0.049} color="#bd68ff" anchorX="left" anchorY="middle">
         Curious mind. Developer mindset.
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.86, 0.65, 0.086]} fontSize={0.039} color="#00d9ff" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[-0.86, 0.65, 0.086]} fontSize={0.039} color="#00d9ff" anchorX="left" anchorY="middle">
         Exploring AI · Building projects · Solving problems
       </Text>
       <mesh position={[0, 0.53, 0.085]}>
         <planeGeometry args={[1.82, 0.006]} />
         <meshBasicMaterial color="#21445f" />
       </mesh>
-      <Text sdfGlyphSize={128} position={[-0.86, 0.43, 0.086]} fontSize={0.041} color="#00f0b5" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[-0.86, 0.43, 0.086]} fontSize={0.041} color="#00f0b5" anchorX="left" anchorY="middle">
         ● ALWAYS LEARNING
       </Text>
-      <Text sdfGlyphSize={128} position={[0.86, 0.43, 0.086]} fontSize={0.038} color="#9b7aff" anchorX="right" anchorY="middle">
+      <Text sdfGlyphSize={256} position={[0.86, 0.43, 0.086]} fontSize={0.038} color="#9b7aff" anchorX="right" anchorY="middle">
         AI / CODE / CREATE
       </Text>
       <mesh position={[0, -0.02, 0]}>
@@ -156,7 +156,7 @@ export default function HeroScene() {
   return (
     <div ref={host} className="hero-scene" aria-label="Interactive 3D futuristic developer workspace">
       {isVisible && (
-        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={[1, 1.5]} gl={{ antialias: true, powerPreference: "low-power" }}>
+        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={[1, 2]} gl={{ antialias: true, powerPreference: "low-power" }}>
           <Suspense fallback={null}>
             <ambientLight intensity={1.15} />
             <directionalLight position={[3, 5, 4]} intensity={1.8} color="#b9eaff" />
