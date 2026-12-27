@@ -2,7 +2,7 @@ import { lazy, Suspense } from "react";
 import "./Hero.css";
 
 const HeroScene = lazy(() => import("./HeroScene"));
-const focusAreas = ["AI / ML", "Software Development", "Problem Solving"];
+const focusAreas = ["Machine Learning", "Computer Vision", "Software Development", "Problem Solving"];
 
 export default function Hero() {
   return (
@@ -12,10 +12,11 @@ export default function Hero() {
         <div className="hero-copy">
           <p className="hero-eyebrow"><span /> COMPUTER SCIENCE · AI / ML</p>
           <h1>Hi, I'm <span>Girjendra.</span></h1>
-          <h2>I build <span>intelligent things</span> with code.</h2>
+          <h2>Turning Ideas into Intelligence with <span>AI &amp; Code.</span></h2>
           <p className="hero-description">
-            A Computer Science student exploring AI/ML, software development,
-            and building practical technology-driven solutions.
+            I'm an AI/ML developer exploring machine learning, computer vision,
+            and intelligent systems, while strengthening my software development
+            and problem-solving skills.
           </p>
           <div className="hero-focus">
             {focusAreas.map((item) => <span key={item}>{item}</span>)}
