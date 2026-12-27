@@ -32,20 +32,17 @@ function Monitor() {
       <Text sdfGlyphSize={128} position={[-0.69, 1.56, 0.084]} fontSize={0.052} color="#91a9c4" anchorX="left" anchorY="middle">
         girjendra.dev / workspace
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 1.31, 0.084]} fontSize={0.052} color="#53dff4" anchorX="left" anchorY="middle">
-        THINK. BUILD. INNOVATE.
+      <Text sdfGlyphSize={128} position={[-0.94, 1.31, 0.084]} fontSize={0.066} color="#53dff4" anchorX="left" anchorY="middle">
+        Hey, welcome!
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 1.13, 0.084]} fontSize={0.063} color="#a78bfa" anchorX="left" anchorY="middle">
-        const ideas = "possibilities";
+      <Text sdfGlyphSize={128} position={[-0.94, 1.10, 0.084]} fontSize={0.075} color="#f1f5ff" anchorX="left" anchorY="middle">
+        There's more in you than
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.99, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
-        const build = () =&gt; {"{"}
+      <Text sdfGlyphSize={128} position={[-0.94, 0.94, 0.084]} fontSize={0.075} color="#a78bfa" anchorX="left" anchorY="middle">
+        you've discovered.
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.87, 0.85, 0.084]} fontSize={0.063} color="#8ce6c2" anchorX="left" anchorY="middle">
-        return "intelligence";
-      </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.71, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
-        {"}"}
+      <Text sdfGlyphSize={128} position={[-0.94, 0.75, 0.084]} fontSize={0.047} color="#9bb4ce" anchorX="left" anchorY="middle">
+        Keep exploring. Keep learning. Keep building.
       </Text>
       <mesh position={[0, 0.55, 0.082]}>
         <planeGeometry args={[1.85, 0.008]} />
