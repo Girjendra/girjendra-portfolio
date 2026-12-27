@@ -17,7 +17,7 @@ function Monitor() {
       {/* Native 3D screen UI: rendered directly in WebGL for reliable visibility */}
       <mesh position={[0, 0.9, 0.073]}>
         <planeGeometry args={[2.17, 1.36]} />
-        <meshBasicMaterial color="#07172b" />
+        <meshBasicMaterial color="#030817" />
       </mesh>
       <mesh position={[0, 1.51, 0.078]}>
         <planeGeometry args={[2.12, 0.012]} />
@@ -32,16 +32,19 @@ function Monitor() {
       <Text sdfGlyphSize={128} position={[-0.69, 1.56, 0.084]} fontSize={0.052} color="#91a9c4" anchorX="left" anchorY="middle">
         girjendra.dev / workspace
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 1.31, 0.084]} fontSize={0.066} color="#53dff4" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 1.31, 0.084]} fontSize={0.066} color="#00e5ff" anchorX="left" anchorY="middle">
         Hey, welcome!
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 1.10, 0.084]} fontSize={0.075} color="#f1f5ff" anchorX="left" anchorY="middle">
+      <Html transform position={[-0.43, 1.31, 0.086]} distanceFactor={2.35} style={{ pointerEvents: "none" }}>
+        <span style={{ fontFamily: "Segoe UI Emoji, sans-serif", fontSize: "17px", lineHeight: 1 }}>👋</span>
+      </Html>
+      <Text sdfGlyphSize={128} position={[-0.94, 1.10, 0.084]} fontSize={0.075} color="#e8faff" anchorX="left" anchorY="middle">
         Ideas are meant to be built.
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.91, 0.084]} fontSize={0.052} color="#a78bfa" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 0.91, 0.084]} fontSize={0.052} color="#b45cff" anchorX="left" anchorY="middle">
         Curious mind. Developer mindset.
       </Text>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.73, 0.084]} fontSize={0.047} color="#9bb4ce" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 0.73, 0.084]} fontSize={0.047} color="#00cfff" anchorX="left" anchorY="middle">
         Exploring AI · Building projects · Solving problems
       </Text>
       <Text sdfGlyphSize={128} position={[-0.94, 0.54, 0.084]} fontSize={0.049} color="#53dff4" anchorX="left" anchorY="middle">
@@ -51,18 +54,12 @@ function Monitor() {
         <planeGeometry args={[1.85, 0.008]} />
         <meshBasicMaterial color="#23425d" />
       </mesh>
-      <Text sdfGlyphSize={128} position={[-0.94, 0.30, 0.084]} fontSize={0.05} color="#55e3bf" anchorX="left" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[-0.94, 0.30, 0.084]} fontSize={0.05} color="#00f0b5" anchorX="left" anchorY="middle">
         ● ALWAYS LEARNING
       </Text>
-      <Text sdfGlyphSize={128} position={[0.94, 0.30, 0.084]} fontSize={0.043} color="#8298b4" anchorX="right" anchorY="middle">
+      <Text sdfGlyphSize={128} position={[0.94, 0.30, 0.084]} fontSize={0.043} color="#8b72ff" anchorX="right" anchorY="middle">
         AI  /  CODE  /  CREATE
       </Text>
-      {Array.from({ length: 12 }).map((_, i) => (
-        <mesh key={i} position={[-0.91 + i * 0.165, 0.23, 0.084]}>
-          <planeGeometry args={[0.13, 0.018]} />
-          <meshBasicMaterial color={i < 9 ? (i % 3 === 0 ? "#9b8cff" : "#22c9e8") : "#24405c"} />
-        </mesh>
-      ))}
       <mesh position={[0, -0.02, 0]}>
         <boxGeometry args={[0.16, 0.48, 0.14]} />
         <meshStandardMaterial color="#243b5e" metalness={0.8} roughness={0.25} />
