@@ -134,6 +134,15 @@ function Workspace() {
 export default function HeroScene() {
   const host = useRef(null);
   const [isVisible, setIsVisible] = useState(true);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const media = window.matchMedia("(max-width: 700px)");
+    const update = () => setIsMobile(media.matches);
+    update();
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
 
   useEffect(() => {
     if (!host.current || typeof IntersectionObserver === "undefined") return;
@@ -147,7 +156,7 @@ export default function HeroScene() {
   return (
     <div ref={host} className="hero-scene" aria-label="Interactive 3D futuristic developer workspace">
       {isVisible && (
-        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={[1, 2]} gl={{ antialias: true, powerPreference: "low-power" }}>
+        <Canvas camera={{ position: [0, 1.15, 6.3], fov: 36 }} dpr={isMobile ? 1.2 : [1, 1.5]} gl={{ antialias: !isMobile, powerPreference: "high-performance" }}>
           <Suspense fallback={null}>
             <ambientLight intensity={1.15} />
             <directionalLight position={[3, 5, 4]} intensity={1.8} color="#b9eaff" />
