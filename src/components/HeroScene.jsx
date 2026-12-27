@@ -14,14 +14,19 @@ function Monitor() {
         <planeGeometry args={[2.17, 1.36]} />
         <meshBasicMaterial color="#071426" />
       </mesh>
-      <Html position={[0, 0.9, 0.09]} transform distanceFactor={2.35} occlude>
+      <Html position={[0, 0.9, 0.09]} transform distanceFactor={2.35} style={{ pointerEvents: "none" }}>
         <div className="workspace-screen" aria-hidden="true">
           <div className="screen-top"><i/><i/><i/><span>girjendra.dev / workspace</span></div>
           <div className="screen-code">
-            <span className="code-muted">01</span><b>const</b> <em>build</em> = () =&gt; {"{"}<br/>
-            <span className="code-muted">02</span>&nbsp; <b>return</b> <strong>"ideas → reality"</strong>;<br/>
-            <span className="code-muted">03</span>{"}"}
-            <div className="screen-status"><span/> SYSTEM READY <small>AI · CODE · CREATE</small></div>
+            <div className="screen-project-row"><span className="screen-live-dot"/> <b>BUILDING INTELLIGENCE</b><small>01 / 03</small></div>
+            <div className="screen-editor">
+              <div><span className="code-muted">01</span><b>const</b> <em>ideas</em> = <strong>"possibilities"</strong>;</div>
+              <div><span className="code-muted">02</span><b>const</b> <em>build</em> = () =&gt; {"{"}</div>
+              <div><span className="code-muted">03</span>&nbsp;&nbsp;<b>return</b> <strong>"intelligence"</strong>;</div>
+              <div><span className="code-muted">04</span>{"}"}</div>
+            </div>
+            <div className="screen-progress"><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/></div>
+            <div className="screen-status"><span/> SYSTEM ONLINE <small>AI · CODE · CREATE</small></div>
           </div>
         </div>
       </Html>
