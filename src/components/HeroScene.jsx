@@ -1,6 +1,6 @@
 import { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Float, Html } from "@react-three/drei";
+import { Float, Html, Text } from "@react-three/drei";
 import * as THREE from "three";
 
 function Monitor() {
@@ -14,22 +14,55 @@ function Monitor() {
         <planeGeometry args={[2.17, 1.36]} />
         <meshBasicMaterial color="#071426" />
       </mesh>
-      <Html position={[0, 0.9, 0.09]} transform distanceFactor={2.35} style={{ pointerEvents: "none" }}>
-        <div className="workspace-screen" aria-hidden="true">
-          <div className="screen-top"><i/><i/><i/><span>girjendra.dev / workspace</span></div>
-          <div className="screen-code">
-            <div className="screen-project-row"><span className="screen-live-dot"/> <b>BUILDING INTELLIGENCE</b><small>01 / 03</small></div>
-            <div className="screen-editor">
-              <div><span className="code-muted">01</span><b>const</b> <em>ideas</em> = <strong>"possibilities"</strong>;</div>
-              <div><span className="code-muted">02</span><b>const</b> <em>build</em> = () =&gt; {"{"}</div>
-              <div><span className="code-muted">03</span>&nbsp;&nbsp;<b>return</b> <strong>"intelligence"</strong>;</div>
-              <div><span className="code-muted">04</span>{"}"}</div>
-            </div>
-            <div className="screen-progress"><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/></div>
-            <div className="screen-status"><span/> SYSTEM ONLINE <small>AI · CODE · CREATE</small></div>
-          </div>
-        </div>
-      </Html>
+      {/* Native 3D screen UI: rendered directly in WebGL for reliable visibility */}
+      <mesh position={[0, 0.9, 0.073]}>
+        <planeGeometry args={[2.17, 1.36]} />
+        <meshBasicMaterial color="#07172b" />
+      </mesh>
+      <mesh position={[0, 1.51, 0.078]}>
+        <planeGeometry args={[2.12, 0.012]} />
+        <meshBasicMaterial color="#17344e" />
+      </mesh>
+      {["#ff6b8a", "#ffc66d", "#58e0c1"].map((color, i) => (
+        <mesh key={color} position={[-0.94 + i * 0.075, 1.56, 0.083]}>
+          <circleGeometry args={[0.018, 20]} />
+          <meshBasicMaterial color={color} />
+        </mesh>
+      ))}
+      <Text position={[-0.69, 1.56, 0.084]} fontSize={0.052} color="#91a9c4" anchorX="left" anchorY="middle">
+        girjendra.dev / workspace
+      </Text>
+      <Text position={[-0.94, 1.31, 0.084]} fontSize={0.052} color="#53dff4" anchorX="left" anchorY="middle">
+        THINK. BUILD. INNOVATE.
+      </Text>
+      <Text position={[-0.94, 1.13, 0.084]} fontSize={0.063} color="#a78bfa" anchorX="left" anchorY="middle">
+        const ideas = "possibilities";
+      </Text>
+      <Text position={[-0.94, 0.99, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
+        const build = () =&gt; {"{"}
+      </Text>
+      <Text position={[-0.87, 0.85, 0.084]} fontSize={0.063} color="#8ce6c2" anchorX="left" anchorY="middle">
+        return "intelligence";
+      </Text>
+      <Text position={[-0.94, 0.71, 0.084]} fontSize={0.063} color="#7dd3fc" anchorX="left" anchorY="middle">
+        {"}"}
+      </Text>
+      <mesh position={[0, 0.55, 0.082]}>
+        <planeGeometry args={[1.85, 0.008]} />
+        <meshBasicMaterial color="#23425d" />
+      </mesh>
+      <Text position={[-0.94, 0.39, 0.084]} fontSize={0.05} color="#55e3bf" anchorX="left" anchorY="middle">
+        ● SYSTEM ONLINE
+      </Text>
+      <Text position={[0.94, 0.39, 0.084]} fontSize={0.043} color="#8298b4" anchorX="right" anchorY="middle">
+        AI  /  CODE  /  CREATE
+      </Text>
+      {Array.from({ length: 12 }).map((_, i) => (
+        <mesh key={i} position={[-0.91 + i * 0.165, 0.23, 0.084]}>
+          <planeGeometry args={[0.13, 0.018]} />
+          <meshBasicMaterial color={i < 9 ? (i % 3 === 0 ? "#9b8cff" : "#22c9e8") : "#24405c"} />
+        </mesh>
+      ))}/Html>
       <mesh position={[0, -0.02, 0]}>
         <boxGeometry args={[0.16, 0.48, 0.14]} />
         <meshStandardMaterial color="#243b5e" metalness={0.8} roughness={0.25} />
