@@ -62,7 +62,7 @@ function Monitor() {
           <planeGeometry args={[0.13, 0.018]} />
           <meshBasicMaterial color={i < 9 ? (i % 3 === 0 ? "#9b8cff" : "#22c9e8") : "#24405c"} />
         </mesh>
-      ))}/Html>
+      ))}
       <mesh position={[0, -0.02, 0]}>
         <boxGeometry args={[0.16, 0.48, 0.14]} />
         <meshStandardMaterial color="#243b5e" metalness={0.8} roughness={0.25} />
